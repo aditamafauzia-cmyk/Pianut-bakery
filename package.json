@@ -1,10 +1,5 @@
 {
   "name": "pianut-bakery",
   "version": "1.1.0",
-  "private": true,
-  "description": "Website B2B Pianut Bakery (static HTML, tanpa build step)",
-  "scripts": {
-    "dev": "npx serve .",
-    "build": "echo \"Static site: tidak perlu build\""
-  }
+  "private": true
 }
